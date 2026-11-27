@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #112948;
+  --color-gold: #aa965f;
+  --color-sand: #f5f3ee;
+  --color-ink: #172334;
+  --color-muted: #68717b;
+  --color-line: #e5e2db;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", Arial, sans-serif;
+}
+
+:root { font-family: var(--font-sans); color: var(--color-ink); background: #fff; font-synthesis: none; text-rendering: optimizeLegibility; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { margin: 0; min-width: 320px; overflow-x: hidden; }
+*, *::before, *::after { box-sizing: border-box; }
+::selection { background: #aa965f; color: #112948; }
+.container-shell { width: min(100% - 2.5rem, 1160px); margin-inline: auto; }
+.section-pad { padding-block: clamp(4.5rem, 9vw, 7.5rem); }
+.eyebrow { color: var(--color-gold); font-size: .68rem; font-weight: 600; letter-spacing: .22em; line-height: 1.5; text-transform: uppercase; }
+.button { display: inline-flex; min-height: 3.15rem; align-items: center; justify-content: center; gap: .65rem; padding: .85rem 1.25rem; font-size: .78rem; font-weight: 600; letter-spacing: .02em; transition: transform .2s, background-color .2s, border-color .2s; }
+.button:hover { transform: translateY(-2px); }
+.button:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 3px; }
+.button-gold { background: var(--color-gold); color: var(--color-navy); }
+.button-gold:hover { background: #c0ad77; }
+.button-outline { border: 1px solid rgb(255 255 255 / .38); color: white; }
+.button-outline:hover { border-color: var(--color-gold); }
+.nav-link { position: relative; color: rgb(255 255 255 / .78); font-size: .78rem; transition: color .2s; }
+.nav-link:hover { color: white; }
+.nav-link.is-active { color: #d3bf82; }
+.nav-link.is-active::after { position: absolute; right: 0; bottom: -10px; left: 0; height: 1px; background: var(--color-gold); content: ""; }
+.skip-link { position: fixed; z-index: 100; top: -5rem; left: 1rem; background: white; padding: .75rem 1rem; color: var(--color-navy); }
+.skip-link:focus { top: 1rem; }
+@media (min-width: 640px) { .container-shell { width: min(100% - 4rem, 1160px); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
