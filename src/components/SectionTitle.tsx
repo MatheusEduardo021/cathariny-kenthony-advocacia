@@ -1,4 +1,6 @@
-type Props = { eyebrow?: string; title: string; centered?: boolean; light?: boolean }
+import type { ReactNode } from 'react'
+
+type Props = { eyebrow?: string; title: ReactNode; centered?: boolean; light?: boolean }
 
 export function SectionTitle({ eyebrow, title, centered = false, light = false }: Props) {
   return <div className={`${centered ? 'text-center' : ''} ${light ? 'text-white' : 'text-ink'}`}>
